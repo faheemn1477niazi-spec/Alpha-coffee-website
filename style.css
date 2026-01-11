@@ -1,0 +1,194 @@
+/*--- VARIABLES ---*/
+:root {
+ --bg: #f6efe9;
+ --text: #3e2723;
+ --card: #ffffff;
+ --coffee: linear-gradient(45deg,#6f4e37,#a47551,#d7b899);
+}
+
+/*--- GLOBAL ---*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site {
+  min-height: 100vh;
+}
+
+#darkToggle:checked ~ .site {
+ background-color: #1b1b1b;
+ color: #f5f5f5;
+--card: #2a2a2a;
+}
+
+/*--- DARK MODE BUTTON ---*/
+.dark-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #000;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* --- brand-name */
+.brand-name{
+  font-size: 54px;
+  font-weight: 600px;
+  letter-spacing: 1px;
+}
+
+/* name */
+.name{
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/*--- HERO ---*/
+.hero {
+  background: var(--coffee);
+  color: white;
+  text-align: center;
+  padding: 120px;
+  animation: drop 1s;
+}
+
+.hero nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500px;
+  font-size: 15px;
+}
+
+@keyframes drop {
+  from {
+    transform: translateY(-80px); opacity:0;
+  }
+  to {
+    transform: translateY(0); opacity:1;
+  }
+}
+
+/*--- CAROUSEL ---*/
+.carousel {
+  width: 90%;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.slides {
+  display: flex;
+  width: 300%;
+  animation: slide 12s infinite;
+}
+
+.slide {
+  width: 100%;
+  padding: 100px;
+  font-size: 2.5rem;
+  text-align: center;
+  color: white;
+}
+
+.s1 {
+  background:#6f4e37;
+}
+.s2 {
+  background:#a47551;
+}
+.s3 {
+  background:#d7b899;
+}
+
+@keyframes slide {
+  0%{
+    margin-left:0;
+  }
+  33%{
+    margin-left:-100%;
+  }
+  66%{
+    margin-left:-200%;
+  }
+  100%{
+    margin-left:0;
+  }
+}
+
+/*--- ABOUT ---*/
+.about {
+  padding: 50px;
+  text-align: center;
+  animation: fade 1s;
+}
+
+/*--- PAGES ---*/
+.page-box {
+  width: 460px;
+  height: 400px;
+  margin: 100px auto;
+  margin-top: 200px;
+  background: var(--card);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  animation: fade 1s;
+}
+
+.back {
+  display: block;
+  margin-top: 25px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text);
+}
+
+/*--- MENU ---*/
+.menu-item {
+  background: #e6d3c2;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+/* --- FORMS --- */
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: var(--coffee);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/*--- FOOTER ---*/
+footer {
+  background: #3e2723;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@keyframes fade {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
